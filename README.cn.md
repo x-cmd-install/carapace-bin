@@ -14,11 +14,11 @@ x install carapace-bin
 
 ## 代码洞察
 
-合计: **523,453** 行代码（覆盖前 5 种语言、共 **23124** 个文件）。
+合计: **523,538** 行代码（覆盖前 5 种语言、共 **23124** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 396,872 | 5,948 | 73,642 | 16196 |
+| Go | 396,957 | 5,948 | 73,642 | 16196 |
 | Yaml | 119,261 | 6,685 | 4,504 | 6905 |
 | Json | 6,066 | 0 | 0 | 1 |
 | Sh | 539 | 30 | 121 | 18 |
@@ -33,7 +33,7 @@ x install carapace-bin
 ## 发布
 
 - **最新版本**: `v1.8.5` (2026-11-23)
-- **最近提交**: 2026-11-30
+- **最近提交**: 2026-12-02
 - **Release 含资产**: 27 个
 
 ## 流行度
@@ -42,18 +42,18 @@ x install carapace-bin
 
 ## 累计统计
 
-- **发布数**: 189 · **已合并 PR**: 3357 · **开放 PR**: 12 · **已关闭 issue**: 331 · **开放 issue**: 51 · **提交数**: 6994
+- **发布数**: 189 · **已合并 PR**: 3359 · **开放 PR**: 12 · **已关闭 issue**: 331 · **开放 issue**: 51 · **提交数**: 6998
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 4 | 44 | 5 | 4 | 5 | 44 |
-| last60d | 2026-10-02 | 5 | 96 | 7 | 9 | 6 | 158 |
-| 90d | 2026-09-02 | 6 | 137 | 7 | 16 | 7 | 210 |
-| last180d | 2026-06-04 | 9 | 355 | 9 | 29 | 11 | 534 |
-| 360d | 2025-12-06 | 19 | 661 | 10 | 67 | 21 | 912 |
-| last720d | 2024-12-11 | 34 | 1024 | 12 | 132 | 33 | 2214 |
+| 30d | 2026-11-02 | 3 | 40 | 5 | 2 | 5 | 46 |
+| last60d | 2026-10-03 | 5 | 94 | 7 | 9 | 6 | 160 |
+| 90d | 2026-09-03 | 6 | 137 | 7 | 15 | 7 | 212 |
+| last180d | 2026-06-05 | 9 | 357 | 9 | 29 | 11 | 536 |
+| 360d | 2025-12-07 | 19 | 662 | 10 | 67 | 21 | 914 |
+| last720d | 2024-12-12 | 34 | 1026 | 12 | 132 | 33 | 2218 |
 
 ## Release 资产
 
@@ -87,10 +87,6 @@ x install carapace-bin
 | [carapace-bin_1.8.5_windows_arm64.zip](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_windows_arm64.zip) | 17.6 MiB | `native/win/arm64` |
 | [carapace.db.gz](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace.db.gz) | 812.7 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/carapace-bin) 上共有 **2** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
-
 ## 改进这些数据
 
 carapace-bin 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `carapace-bin` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -100,4 +96,4 @@ carapace-bin 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T15:51:28Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T21:26:34Z._
