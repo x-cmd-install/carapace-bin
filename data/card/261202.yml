@@ -1,0 +1,168 @@
+about:
+  description: "A multi-shell completion binary."
+  license: MIT
+  homepage: https://carapace.sh
+  head: 8167728
+  archived: false
+  latestVersion: "v1.8.5"
+  latestRelease: "v1.8.5"
+  latestPrerelease: ""
+  collectedAt: 2026-12-02T21:25:47Z
+timeline:
+  created: 2020-04-20
+  lastCommit: 2026-12-02
+  lastVersion: 2026-11-23
+  lastRelease: 2026-11-23
+  lastPrerelease: 
+popularity:
+  star: 2032
+  watcher: 5
+  fork: 160
+  release: 189
+  contributor: 93
+  pullRequest: 3499
+  issue: 382
+language:
+  Go: 17688790
+  Shell: 22929
+  PowerShell: 9173
+  Nushell: 6268
+  Dockerfile: 5285
+  Python: 5116
+  Lua: 4275
+  Elvish: 3201
+  Nix: 751
+totalBytes: 17745788
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 3
+    mergedPR: 40
+    openPR: 5
+    closedIssue: 2
+    openIssue: 5
+    commit: 46
+  last60d:
+    since: 2026-10-03
+    release: 5
+    mergedPR: 94
+    openPR: 7
+    closedIssue: 9
+    openIssue: 6
+    commit: 160
+  last90d:
+    since: 2026-09-03
+    release: 6
+    mergedPR: 137
+    openPR: 7
+    closedIssue: 15
+    openIssue: 7
+    commit: 212
+  last180d:
+    since: 2026-06-05
+    release: 9
+    mergedPR: 357
+    openPR: 9
+    closedIssue: 29
+    openIssue: 11
+    commit: 536
+  last360d:
+    since: 2025-12-07
+    release: 19
+    mergedPR: 662
+    openPR: 10
+    closedIssue: 67
+    openIssue: 21
+    commit: 914
+  last720d:
+    since: 2024-12-12
+    release: 34
+    mergedPR: 1026
+    openPR: 12
+    closedIssue: 132
+    openIssue: 33
+    commit: 2218
+total:
+  release: 189
+  mergedPR: 3359
+  openPR: 12
+  closedIssue: 331
+  openIssue: 51
+  commit: 6998
+---
+path: /home/runner/.x-repo/github.com/carapace-sh/carapace-bin
+collectedAt: 2026-12-02T21:25:57Z
+loc:
+  Go:
+    code: 396957
+    comments: 5948
+    blanks: 73642
+    files: 16196
+  Yaml:
+    code: 119261
+    comments: 6685
+    blanks: 4504
+    files: 6905
+  Json:
+    code: 6066
+    comments: 0
+    blanks: 0
+    files: 1
+  Sh:
+    code: 539
+    comments: 30
+    blanks: 121
+    files: 18
+  PowerShell:
+    code: 234
+    comments: 8
+    blanks: 46
+    files: 4
+  Lua:
+    code: 140
+    comments: 0
+    blanks: 36
+    files: 4
+  Python:
+    code: 138
+    comments: 4
+    blanks: 38
+    files: 4
+  Elvish:
+    code: 88
+    comments: 4
+    blanks: 8
+    files: 4
+  Fish:
+    code: 72
+    comments: 4
+    blanks: 14
+    files: 4
+  Nix:
+    code: 23
+    comments: 0
+    blanks: 4
+    files: 2
+  Toml:
+    code: 19
+    comments: 0
+    blanks: 4
+    files: 1
+  Bitbake:
+    code: 1
+    comments: 1
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 38397
+    blanks: 15995
+    files: 370
+total:
+  code: 532379
+  comments: 52116
+  blanks: 95156
+  files: 23514
+---
+
+---
