@@ -33,27 +33,27 @@ Total: **524,537** lines of code across **23159** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.8.5` (2026-11-23)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 - **Assets in release**: 27
 
 ## Popularity
 
-- **Stars**: 2,033 · **Forks**: 163 · **Open issues**: 382 · **Contributors**: 93
+- **Stars**: 2,034 · **Forks**: 163 · **Open issues**: 382 · **Contributors**: 93
 
 ## Totals (cumulative)
 
-- **Releases**: 189 · **Merged PRs**: 3360 · **Open PRs**: 18 · **Closed issues**: 331 · **Open issues**: 51 · **Commits**: 7002
+- **Releases**: 189 · **Merged PRs**: 3361 · **Open PRs**: 19 · **Closed issues**: 331 · **Open issues**: 51 · **Commits**: 7004
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 3 | 37 | 11 | 2 | 5 | 49 |
-| last60d | 2026-10-05 | 5 | 94 | 13 | 9 | 6 | 163 |
-| 90d | 2026-09-05 | 6 | 133 | 13 | 15 | 6 | 215 |
-| last180d | 2026-06-07 | 9 | 355 | 15 | 29 | 11 | 539 |
-| 360d | 2025-12-09 | 19 | 660 | 16 | 67 | 21 | 917 |
-| last720d | 2024-12-14 | 34 | 1023 | 18 | 132 | 33 | 2216 |
+| 30d | 2026-11-05 | 3 | 38 | 12 | 2 | 5 | 50 |
+| last60d | 2026-10-06 | 5 | 93 | 14 | 9 | 6 | 164 |
+| 90d | 2026-09-06 | 6 | 134 | 14 | 15 | 6 | 216 |
+| last180d | 2026-06-08 | 9 | 355 | 16 | 29 | 11 | 540 |
+| 360d | 2025-12-10 | 17 | 660 | 17 | 67 | 21 | 918 |
+| last720d | 2024-12-15 | 34 | 1021 | 19 | 131 | 33 | 2214 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for carapace-bin lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:40:46Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:27:23Z._
