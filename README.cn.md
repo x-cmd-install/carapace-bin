@@ -14,11 +14,11 @@ x install carapace-bin
 
 ## 代码洞察
 
-合计: **524,826** 行代码（覆盖前 5 种语言、共 **23164** 个文件）。
+合计: **525,443** 行代码（覆盖前 5 种语言、共 **23173** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 397,245 | 5,980 | 73,661 | 16200 |
+| Go | 397,862 | 5,987 | 73,721 | 16209 |
 | Yaml | 120,261 | 6,845 | 4,556 | 6941 |
 | Json | 6,066 | 0 | 0 | 1 |
 | Sh | 539 | 30 | 121 | 18 |
@@ -32,60 +32,60 @@ x install carapace-bin
 
 ## 发布
 
-- **最新版本**: `v1.8.5` (2026-11-23)
-- **最近提交**: 2026-12-05
+- **最新版本**: `v1.8.6` (2026-12-06)
+- **最近提交**: 2026-12-07
 - **Release 含资产**: 27 个
 
 ## 流行度
 
-- **Star**: 2,036 · **Fork**: 164 · **开放 issue**: 382 · **贡献者**: 93
+- **Star**: 2,037 · **Fork**: 167 · **开放 issue**: 382 · **贡献者**: 96
 
 ## 累计统计
 
-- **发布数**: 189 · **已合并 PR**: 3362 · **开放 PR**: 17 · **已关闭 issue**: 331 · **开放 issue**: 51 · **提交数**: 7009
+- **发布数**: 190 · **已合并 PR**: 3371 · **开放 PR**: 13 · **已关闭 issue**: 333 · **开放 issue**: 49 · **提交数**: 7031
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 3 | 37 | 10 | 2 | 5 | 49 |
-| last60d | 2026-10-07 | 5 | 94 | 12 | 9 | 6 | 153 |
-| 90d | 2026-09-07 | 6 | 135 | 12 | 15 | 6 | 214 |
-| last180d | 2026-06-09 | 9 | 354 | 14 | 29 | 11 | 519 |
-| 360d | 2025-12-11 | 17 | 660 | 15 | 67 | 21 | 916 |
-| last720d | 2024-12-16 | 34 | 1021 | 17 | 131 | 33 | 2211 |
+| 30d | 2026-11-08 | 4 | 45 | 6 | 3 | 4 | 62 |
+| last60d | 2026-10-09 | 6 | 101 | 8 | 9 | 5 | 166 |
+| 90d | 2026-09-09 | 7 | 141 | 8 | 16 | 5 | 227 |
+| last180d | 2026-06-11 | 10 | 360 | 10 | 30 | 10 | 532 |
+| 360d | 2025-12-13 | 18 | 667 | 11 | 67 | 20 | 929 |
+| last720d | 2024-12-18 | 34 | 1028 | 13 | 130 | 32 | 2229 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [carapace-bin_1.8.5_android_386.termux.deb](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_android_386.termux.deb) | 24.8 MiB | `other` |
-| [carapace-bin_1.8.5_android_amd64.termux.deb](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_android_amd64.termux.deb) | 20.7 MiB | `other` |
-| [carapace-bin_1.8.5_android_arm64.termux.deb](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_android_arm64.termux.deb) | 19.4 MiB | `other` |
-| [carapace-bin_1.8.5_android_armv6.termux.deb](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_android_armv6.termux.deb) | 22.8 MiB | `other` |
-| [carapace-bin_1.8.5_checksums.txt](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_checksums.txt) | 2.5 KiB | `other` |
-| [carapace-bin_1.8.5_darwin_amd64.tar.gz](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_darwin_amd64.tar.gz) | 19.6 MiB | `native/darwin/x64` |
-| [carapace-bin_1.8.5_darwin_arm64.tar.gz](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_darwin_arm64.tar.gz) | 18.9 MiB | `native/darwin/arm64` |
-| [carapace-bin_1.8.5_linux_386.apk](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_linux_386.apk) | 19.7 MiB | `other` |
-| [carapace-bin_1.8.5_linux_386.deb](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_linux_386.deb) | 18.6 MiB | `other` |
-| [carapace-bin_1.8.5_linux_386.rpm](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_linux_386.rpm) | 19.3 MiB | `other` |
-| [carapace-bin_1.8.5_linux_386.tar.gz](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_linux_386.tar.gz) | 18.6 MiB | `native/unknown` |
-| [carapace-bin_1.8.5_linux_amd64.apk](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_linux_amd64.apk) | 21.3 MiB | `native/linux/x64` |
-| [carapace-bin_1.8.5_linux_amd64.deb](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_linux_amd64.deb) | 20.2 MiB | `native/linux/x64` |
-| [carapace-bin_1.8.5_linux_amd64.rpm](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_linux_amd64.rpm) | 20.9 MiB | `native/linux/x64` |
-| [carapace-bin_1.8.5_linux_amd64.tar.gz](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_linux_amd64.tar.gz) | 20.2 MiB | `native/linux/x64` |
-| [carapace-bin_1.8.5_linux_arm64.apk](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_linux_arm64.apk) | 19.5 MiB | `native/linux/arm64` |
-| [carapace-bin_1.8.5_linux_arm64.deb](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_linux_arm64.deb) | 18.6 MiB | `native/linux/arm64` |
-| [carapace-bin_1.8.5_linux_arm64.rpm](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_linux_arm64.rpm) | 19.1 MiB | `native/linux/arm64` |
-| [carapace-bin_1.8.5_linux_arm64.tar.gz](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_linux_arm64.tar.gz) | 18.6 MiB | `native/linux/arm64` |
-| [carapace-bin_1.8.5_termux_386.tar.gz](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_termux_386.tar.gz) | 24.8 MiB | `native/unknown` |
-| [carapace-bin_1.8.5_termux_amd64.tar.gz](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_termux_amd64.tar.gz) | 20.7 MiB | `native/linux/x64` |
-| [carapace-bin_1.8.5_termux_arm64.tar.gz](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_termux_arm64.tar.gz) | 19.4 MiB | `native/linux/arm64` |
-| [carapace-bin_1.8.5_termux_armv6.tar.gz](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_termux_armv6.tar.gz) | 22.8 MiB | `native/linux/arm` |
-| [carapace-bin_1.8.5_windows_386.zip](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_windows_386.zip) | 19.0 MiB | `native/win/x64` |
-| [carapace-bin_1.8.5_windows_amd64.zip](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_windows_amd64.zip) | 19.5 MiB | `native/win/x64` |
-| [carapace-bin_1.8.5_windows_arm64.zip](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace-bin_1.8.5_windows_arm64.zip) | 17.6 MiB | `native/win/arm64` |
-| [carapace.db.gz](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.5/carapace.db.gz) | 812.7 KiB | `other` |
+| [carapace-bin_1.8.6_android_386.termux.deb](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_android_386.termux.deb) | 25.0 MiB | `other` |
+| [carapace-bin_1.8.6_android_amd64.termux.deb](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_android_amd64.termux.deb) | 20.8 MiB | `other` |
+| [carapace-bin_1.8.6_android_arm64.termux.deb](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_android_arm64.termux.deb) | 19.5 MiB | `other` |
+| [carapace-bin_1.8.6_android_armv6.termux.deb](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_android_armv6.termux.deb) | 23.0 MiB | `other` |
+| [carapace-bin_1.8.6_checksums.txt](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_checksums.txt) | 2.5 KiB | `other` |
+| [carapace-bin_1.8.6_darwin_amd64.tar.gz](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_darwin_amd64.tar.gz) | 19.7 MiB | `native/darwin/x64` |
+| [carapace-bin_1.8.6_darwin_arm64.tar.gz](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_darwin_arm64.tar.gz) | 19.0 MiB | `native/darwin/arm64` |
+| [carapace-bin_1.8.6_linux_386.apk](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_linux_386.apk) | 19.8 MiB | `other` |
+| [carapace-bin_1.8.6_linux_386.deb](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_linux_386.deb) | 18.7 MiB | `other` |
+| [carapace-bin_1.8.6_linux_386.rpm](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_linux_386.rpm) | 19.4 MiB | `other` |
+| [carapace-bin_1.8.6_linux_386.tar.gz](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_linux_386.tar.gz) | 18.8 MiB | `native/unknown` |
+| [carapace-bin_1.8.6_linux_amd64.apk](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_linux_amd64.apk) | 21.4 MiB | `native/linux/x64` |
+| [carapace-bin_1.8.6_linux_amd64.deb](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_linux_amd64.deb) | 20.3 MiB | `native/linux/x64` |
+| [carapace-bin_1.8.6_linux_amd64.rpm](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_linux_amd64.rpm) | 21.0 MiB | `native/linux/x64` |
+| [carapace-bin_1.8.6_linux_amd64.tar.gz](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_linux_amd64.tar.gz) | 20.3 MiB | `native/linux/x64` |
+| [carapace-bin_1.8.6_linux_arm64.apk](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_linux_arm64.apk) | 19.7 MiB | `native/linux/arm64` |
+| [carapace-bin_1.8.6_linux_arm64.deb](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_linux_arm64.deb) | 18.8 MiB | `native/linux/arm64` |
+| [carapace-bin_1.8.6_linux_arm64.rpm](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_linux_arm64.rpm) | 19.3 MiB | `native/linux/arm64` |
+| [carapace-bin_1.8.6_linux_arm64.tar.gz](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_linux_arm64.tar.gz) | 18.7 MiB | `native/linux/arm64` |
+| [carapace-bin_1.8.6_termux_386.tar.gz](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_termux_386.tar.gz) | 25.0 MiB | `native/unknown` |
+| [carapace-bin_1.8.6_termux_amd64.tar.gz](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_termux_amd64.tar.gz) | 20.8 MiB | `native/linux/x64` |
+| [carapace-bin_1.8.6_termux_arm64.tar.gz](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_termux_arm64.tar.gz) | 19.5 MiB | `native/linux/arm64` |
+| [carapace-bin_1.8.6_termux_armv6.tar.gz](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_termux_armv6.tar.gz) | 23.0 MiB | `native/linux/arm` |
+| [carapace-bin_1.8.6_windows_386.zip](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_windows_386.zip) | 19.1 MiB | `native/win/x64` |
+| [carapace-bin_1.8.6_windows_amd64.zip](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_windows_amd64.zip) | 19.6 MiB | `native/win/x64` |
+| [carapace-bin_1.8.6_windows_arm64.zip](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_windows_arm64.zip) | 17.7 MiB | `native/win/arm64` |
+| [carapace.db.zst](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace.db.zst) | 16.0 KiB | `other` |
 
 ## 改进这些数据
 
@@ -96,4 +96,4 @@ carapace-bin 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:13:55Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T10:47:59Z._
