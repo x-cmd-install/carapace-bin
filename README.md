@@ -38,7 +38,7 @@ Total: **525,443** lines of code across **23173** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,037 · **Forks**: 167 · **Open issues**: 382 · **Contributors**: 96
+- **Stars**: 2,039 · **Forks**: 166 · **Open issues**: 382 · **Contributors**: 96
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **525,443** lines of code across **23173** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 4 | 45 | 6 | 3 | 4 | 62 |
-| last60d | 2026-10-09 | 6 | 101 | 8 | 9 | 5 | 166 |
-| 90d | 2026-09-09 | 7 | 141 | 8 | 16 | 5 | 227 |
-| last180d | 2026-06-11 | 10 | 360 | 10 | 30 | 10 | 532 |
-| 360d | 2025-12-13 | 18 | 667 | 11 | 67 | 20 | 929 |
-| last720d | 2024-12-18 | 34 | 1028 | 13 | 130 | 32 | 2229 |
+| 30d | 2026-11-09 | 4 | 45 | 6 | 3 | 4 | 62 |
+| last60d | 2026-10-10 | 6 | 99 | 8 | 9 | 5 | 166 |
+| 90d | 2026-09-10 | 7 | 141 | 8 | 16 | 5 | 227 |
+| last180d | 2026-06-12 | 10 | 357 | 10 | 30 | 10 | 532 |
+| 360d | 2025-12-14 | 18 | 667 | 11 | 66 | 20 | 929 |
+| last720d | 2024-12-19 | 34 | 1028 | 13 | 130 | 32 | 2229 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for carapace-bin lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T10:47:58Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:17:57Z._
