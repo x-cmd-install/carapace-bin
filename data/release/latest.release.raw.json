@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 26198696,
       "digest": "sha256:53e9cc7df775f75139e0b30e5e10950349c8ee3414e53f89566fa4597a21f858",
-      "download_count": 4,
+      "download_count": 7,
       "created_at": "2026-12-06T17:32:41Z",
       "updated_at": "2026-12-06T17:32:43Z",
       "browser_download_url": "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_android_386.termux.deb"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 21820568,
       "digest": "sha256:cd03d34b379bbbc7b42eaf4e69d13b9674ca4a0bab644bc90a6196e4d2f8f202",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-06T17:32:42Z",
       "updated_at": "2026-12-06T17:32:43Z",
       "browser_download_url": "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_android_amd64.termux.deb"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2586,
       "digest": "sha256:acceaae6cf41ca1470572ee828916454fed3a0f438d28e4548167b3bd070a6f9",
-      "download_count": 85,
+      "download_count": 91,
       "created_at": "2026-12-06T17:32:43Z",
       "updated_at": "2026-12-06T17:32:43Z",
       "browser_download_url": "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_checksums.txt"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 20677018,
       "digest": "sha256:49d3891bf9f5384a3575df28194ea5bef4000c065c65aeebc3859e3e43e57092",
-      "download_count": 27,
+      "download_count": 30,
       "created_at": "2026-12-06T17:32:34Z",
       "updated_at": "2026-12-06T17:32:35Z",
       "browser_download_url": "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_darwin_amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 19921920,
       "digest": "sha256:25e1cb99e6e7474afa768969a4185f2cc16e5a44f8823d7e9ac0559a2fa0d380",
-      "download_count": 272,
+      "download_count": 301,
       "created_at": "2026-12-06T17:32:34Z",
       "updated_at": "2026-12-06T17:32:35Z",
       "browser_download_url": "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_darwin_arm64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 19660908,
       "digest": "sha256:e02d78030213ebff5d67f8a61b53954b21550f932b35e15509dbb5be076f969c",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-12-06T17:32:32Z",
       "updated_at": "2026-12-06T17:32:33Z",
       "browser_download_url": "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_linux_386.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 22397419,
       "digest": "sha256:12aacc2666c2028d0e2c3259e2ca381ae0e207f5df51113f8ca3079f66ebb0f7",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-06T17:32:38Z",
       "updated_at": "2026-12-06T17:32:39Z",
       "browser_download_url": "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_linux_amd64.apk"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 21287752,
       "digest": "sha256:1db13f459acbd36f8259b731bde916189f16519317ba27e28f127095fe539be2",
-      "download_count": 57,
+      "download_count": 58,
       "created_at": "2026-12-06T17:32:41Z",
       "updated_at": "2026-12-06T17:32:43Z",
       "browser_download_url": "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_linux_amd64.deb"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 21288033,
       "digest": "sha256:d9e4b66ff3085a92637baa77f5543f3e1d1344414e0c1086871e9cd4645532ae",
-      "download_count": 2249,
+      "download_count": 2607,
       "created_at": "2026-12-06T17:32:32Z",
       "updated_at": "2026-12-06T17:32:33Z",
       "browser_download_url": "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_linux_amd64.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 19660122,
       "digest": "sha256:38757844ffcecb792767d66a68479711997400c36b7b8bc94686dd608b26683d",
-      "download_count": 237,
+      "download_count": 253,
       "created_at": "2026-12-06T17:32:32Z",
       "updated_at": "2026-12-06T17:32:33Z",
       "browser_download_url": "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_linux_arm64.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 20061747,
       "digest": "sha256:4c6a30db96fe41d740e396be5e3630ab9c81a4891afb7825e058b7df7b98819b",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-06T17:32:32Z",
       "updated_at": "2026-12-06T17:32:33Z",
       "browser_download_url": "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_windows_386.zip"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 20588033,
       "digest": "sha256:80e98ae6ac9c8854f23cb6f8345ccc6a4b82730aa00aa2e60c2cfb2b5c888408",
-      "download_count": 1504,
+      "download_count": 1698,
       "created_at": "2026-12-06T17:32:34Z",
       "updated_at": "2026-12-06T17:32:35Z",
       "browser_download_url": "https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_windows_amd64.zip"
