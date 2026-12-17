@@ -14,12 +14,12 @@ x install carapace-bin
 
 ## Code insight
 
-Total: **525,482** lines of code across **23171** files in the top 5 languages.
+Total: **531,509** lines of code across **23464** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 397,905 | 5,975 | 73,727 | 16209 |
-| Yaml | 120,257 | 6,843 | 4,556 | 6939 |
+| Go | 403,878 | 6,100 | 75,040 | 16499 |
+| Yaml | 120,311 | 6,843 | 4,562 | 6942 |
 | Json | 6,066 | 0 | 0 | 1 |
 | Sh | 539 | 30 | 121 | 18 |
 | PowerShell | 234 | 8 | 46 | 4 |
@@ -33,27 +33,27 @@ Total: **525,482** lines of code across **23171** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.8.6` (2026-12-06)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-17
 - **Assets in release**: 27
 
 ## Popularity
 
-- **Stars**: 2,043 · **Forks**: 167 · **Open issues**: 382 · **Contributors**: 97
+- **Stars**: 2,041 · **Forks**: 168 · **Open issues**: 382 · **Contributors**: 98
 
 ## Totals (cumulative)
 
-- **Releases**: 190 · **Merged PRs**: 3376 · **Open PRs**: 16 · **Closed issues**: 334 · **Open issues**: 48 · **Commits**: 7046
+- **Releases**: 190 · **Merged PRs**: 3386 · **Open PRs**: 16 · **Closed issues**: 334 · **Open issues**: 48 · **Commits**: 7065
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 4 | 42 | 9 | 3 | 3 | 50 |
-| last60d | 2026-10-17 | 6 | 96 | 11 | 7 | 4 | 151 |
-| 90d | 2026-09-17 | 7 | 139 | 11 | 15 | 5 | 219 |
-| last180d | 2026-06-19 | 10 | 344 | 13 | 30 | 10 | 510 |
-| 360d | 2025-12-21 | 18 | 668 | 14 | 65 | 20 | 933 |
-| last720d | 2024-12-26 | 34 | 1019 | 16 | 129 | 32 | 2209 |
+| 30d | 2026-11-17 | 4 | 50 | 8 | 3 | 3 | 61 |
+| last60d | 2026-10-18 | 5 | 104 | 11 | 6 | 4 | 162 |
+| 90d | 2026-09-18 | 7 | 147 | 11 | 15 | 5 | 230 |
+| last180d | 2026-06-20 | 10 | 352 | 13 | 30 | 10 | 521 |
+| 360d | 2025-12-22 | 18 | 677 | 14 | 64 | 20 | 944 |
+| last720d | 2024-12-27 | 34 | 1028 | 16 | 129 | 32 | 2226 |
 
 ## Release assets
 
@@ -87,10 +87,6 @@ Total: **525,482** lines of code across **23171** files in the top 5 languages.
 | [carapace-bin_1.8.6_windows_arm64.zip](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_windows_arm64.zip) | 17.7 MiB | `native/win/arm64` |
 | [carapace.db.zst](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace.db.zst) | 16.0 KiB | `other` |
 
-## Distribution status
-
-Reported by **2** distros on [repology.org](https://repology.org/project/carapace-bin). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for carapace-bin lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `carapace-bin` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -100,4 +96,4 @@ Install metadata for carapace-bin lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:40:31Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T05:55:10Z._
