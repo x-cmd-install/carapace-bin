@@ -14,12 +14,12 @@ x install carapace-bin
 
 ## Code insight
 
-Total: **531,509** lines of code across **23464** files in the top 5 languages.
+Total: **534,818** lines of code across **23811** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 403,878 | 6,100 | 75,040 | 16499 |
-| Yaml | 120,311 | 6,843 | 4,562 | 6942 |
+| Go | 404,705 | 6,099 | 75,215 | 16540 |
+| Yaml | 122,793 | 7,186 | 4,709 | 7248 |
 | Json | 6,066 | 0 | 0 | 1 |
 | Sh | 539 | 30 | 121 | 18 |
 | PowerShell | 234 | 8 | 46 | 4 |
@@ -38,22 +38,22 @@ Total: **531,509** lines of code across **23464** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,041 · **Forks**: 168 · **Open issues**: 382 · **Contributors**: 98
+- **Stars**: 2,042 · **Forks**: 170 · **Open issues**: 382 · **Contributors**: 99
 
 ## Totals (cumulative)
 
-- **Releases**: 190 · **Merged PRs**: 3386 · **Open PRs**: 16 · **Closed issues**: 334 · **Open issues**: 48 · **Commits**: 7065
+- **Releases**: 190 · **Merged PRs**: 3394 · **Open PRs**: 20 · **Closed issues**: 334 · **Open issues**: 48 · **Commits**: 7083
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 4 | 50 | 8 | 3 | 3 | 61 |
-| last60d | 2026-10-18 | 5 | 104 | 11 | 6 | 4 | 162 |
-| 90d | 2026-09-18 | 7 | 147 | 11 | 15 | 5 | 230 |
-| last180d | 2026-06-20 | 10 | 352 | 13 | 30 | 10 | 521 |
-| 360d | 2025-12-22 | 18 | 677 | 14 | 64 | 20 | 944 |
-| last720d | 2024-12-27 | 34 | 1028 | 16 | 129 | 32 | 2226 |
+| 30d | 2026-11-18 | 4 | 51 | 12 | 2 | 3 | 71 |
+| last60d | 2026-10-19 | 5 | 110 | 15 | 6 | 4 | 172 |
+| 90d | 2026-09-19 | 7 | 154 | 15 | 15 | 5 | 240 |
+| last180d | 2026-06-21 | 9 | 360 | 17 | 29 | 10 | 531 |
+| 360d | 2025-12-23 | 18 | 685 | 18 | 64 | 20 | 954 |
+| last720d | 2024-12-28 | 34 | 1036 | 20 | 128 | 32 | 2242 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for carapace-bin lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T05:55:10Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:00:50Z._
