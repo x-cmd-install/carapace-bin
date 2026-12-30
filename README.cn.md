@@ -38,22 +38,22 @@ x install carapace-bin
 
 ## 流行度
 
-- **Star**: 2,056 · **Fork**: 175 · **开放 issue**: 384 · **贡献者**: 102
+- **Star**: 2,056 · **Fork**: 176 · **开放 issue**: 385 · **贡献者**: 102
 
 ## 累计统计
 
-- **发布数**: 190 · **已合并 PR**: 3407 · **开放 PR**: 25 · **已关闭 issue**: 336 · **开放 issue**: 48 · **提交数**: 7111
+- **发布数**: 190 · **已合并 PR**: 3407 · **开放 PR**: 26 · **已关闭 issue**: 336 · **开放 issue**: 49 · **提交数**: 7111
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 50 | 15 | 2 | 1 | 61 |
-| last60d | 2026-10-30 | 5 | 97 | 19 | 7 | 5 | 113 |
-| 90d | 2026-09-30 | 6 | 147 | 20 | 12 | 6 | 227 |
-| last180d | 2026-07-02 | 7 | 338 | 22 | 29 | 11 | 448 |
-| 360d | 2026-01-03 | 18 | 661 | 23 | 65 | 19 | 892 |
-| last720d | 2025-01-08 | 34 | 1042 | 25 | 127 | 32 | 2258 |
+| 30d | 2026-11-30 | 1 | 49 | 16 | 2 | 2 | 61 |
+| last60d | 2026-10-31 | 5 | 97 | 19 | 7 | 6 | 113 |
+| 90d | 2026-10-01 | 6 | 146 | 21 | 12 | 7 | 227 |
+| last180d | 2026-07-03 | 7 | 336 | 23 | 29 | 10 | 448 |
+| 360d | 2026-01-04 | 18 | 660 | 24 | 65 | 20 | 892 |
+| last720d | 2025-01-09 | 34 | 1042 | 26 | 127 | 33 | 2258 |
 
 ## Release 资产
 
@@ -87,10 +87,6 @@ x install carapace-bin
 | [carapace-bin_1.8.6_windows_arm64.zip](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace-bin_1.8.6_windows_arm64.zip) | 17.7 MiB | `native/win/arm64` |
 | [carapace.db.zst](https://github.com/carapace-sh/carapace-bin/releases/download/v1.8.6/carapace.db.zst) | 16.0 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/carapace-bin) 上共有 **2** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
-
 ## 改进这些数据
 
 carapace-bin 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `carapace-bin` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -100,4 +96,4 @@ carapace-bin 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T06:55:29Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T06:01:58Z._
