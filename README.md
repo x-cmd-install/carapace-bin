@@ -33,27 +33,27 @@ Total: **537,888** lines of code across **23945** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.8.6` (2026-12-06)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-31
 - **Assets in release**: 27
 
 ## Popularity
 
-- **Stars**: 2,056 · **Forks**: 176 · **Open issues**: 385 · **Contributors**: 102
+- **Stars**: 2,057 · **Forks**: 176 · **Open issues**: 385 · **Contributors**: 102
 
 ## Totals (cumulative)
 
-- **Releases**: 190 · **Merged PRs**: 3407 · **Open PRs**: 26 · **Closed issues**: 336 · **Open issues**: 49 · **Commits**: 7111
+- **Releases**: 190 · **Merged PRs**: 3408 · **Open PRs**: 26 · **Closed issues**: 336 · **Open issues**: 49 · **Commits**: 7113
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 49 | 16 | 2 | 2 | 61 |
-| last60d | 2026-10-31 | 5 | 97 | 19 | 7 | 6 | 113 |
-| 90d | 2026-10-01 | 6 | 146 | 21 | 12 | 7 | 227 |
-| last180d | 2026-07-03 | 7 | 336 | 23 | 29 | 10 | 448 |
-| 360d | 2026-01-04 | 18 | 660 | 24 | 65 | 20 | 892 |
-| last720d | 2025-01-09 | 34 | 1042 | 26 | 127 | 33 | 2258 |
+| 30d | 2026-12-01 | 1 | 49 | 16 | 2 | 2 | 62 |
+| last60d | 2026-11-01 | 5 | 95 | 19 | 7 | 6 | 114 |
+| 90d | 2026-10-02 | 6 | 147 | 21 | 12 | 7 | 228 |
+| last180d | 2026-07-04 | 7 | 333 | 23 | 28 | 10 | 449 |
+| 360d | 2026-01-05 | 18 | 658 | 24 | 65 | 20 | 893 |
+| last720d | 2025-01-10 | 34 | 1043 | 26 | 127 | 33 | 2260 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for carapace-bin lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:01:57Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:00:29Z._
