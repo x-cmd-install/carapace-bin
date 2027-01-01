@@ -14,11 +14,11 @@ x install carapace-bin
 
 ## Code insight
 
-Total: **537,888** lines of code across **23945** files in the top 5 languages.
+Total: **537,947** lines of code across **23946** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 406,720 | 6,134 | 75,690 | 16648 |
+| Go | 406,779 | 6,134 | 75,697 | 16649 |
 | Yaml | 123,848 | 7,186 | 4,710 | 7274 |
 | Json | 6,066 | 0 | 0 | 1 |
 | Sh | 539 | 30 | 121 | 18 |
@@ -38,22 +38,22 @@ Total: **537,888** lines of code across **23945** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,057 · **Forks**: 176 · **Open issues**: 385 · **Contributors**: 102
+- **Stars**: 2,057 · **Forks**: 176 · **Open issues**: 386 · **Contributors**: 102
 
 ## Totals (cumulative)
 
-- **Releases**: 190 · **Merged PRs**: 3408 · **Open PRs**: 26 · **Closed issues**: 336 · **Open issues**: 49 · **Commits**: 7113
+- **Releases**: 190 · **Merged PRs**: 3409 · **Open PRs**: 25 · **Closed issues**: 337 · **Open issues**: 49 · **Commits**: 7117
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 49 | 16 | 2 | 2 | 62 |
-| last60d | 2026-11-01 | 5 | 95 | 19 | 7 | 6 | 114 |
-| 90d | 2026-10-02 | 6 | 147 | 21 | 12 | 7 | 228 |
-| last180d | 2026-07-04 | 7 | 333 | 23 | 28 | 10 | 449 |
-| 360d | 2026-01-05 | 18 | 658 | 24 | 65 | 20 | 893 |
-| last720d | 2025-01-10 | 34 | 1043 | 26 | 127 | 33 | 2260 |
+| 30d | 2026-12-02 | 1 | 49 | 15 | 3 | 2 | 65 |
+| last60d | 2026-11-02 | 4 | 90 | 18 | 6 | 6 | 117 |
+| 90d | 2026-10-03 | 6 | 144 | 20 | 13 | 7 | 231 |
+| last180d | 2026-07-05 | 7 | 331 | 22 | 29 | 10 | 452 |
+| 360d | 2026-01-06 | 18 | 658 | 23 | 65 | 20 | 896 |
+| last720d | 2025-01-11 | 34 | 1043 | 25 | 128 | 33 | 2264 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for carapace-bin lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:00:29Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:31:10Z._
